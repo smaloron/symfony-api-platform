@@ -4,7 +4,39 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="6de267d6-c21a-474c-a888-fb1ec55bf42d" name="Changes" comment="Initial commit" />
+    <list default="true" id="6de267d6-c21a-474c-a888-fb1ec55bf42d" name="Changes" comment="Initial commit">
+      <change afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/api/.editorconfig" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/api/.env" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/api/.env.dev" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/api/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/api/bin/console" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/api/composer.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/api/composer.lock" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/api/config/bundles.php" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/api/config/packages/cache.yaml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/api/config/packages/framework.yaml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/api/config/packages/routing.yaml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/api/config/preload.php" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/api/config/reference.php" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/api/config/routes.yaml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/api/config/routes/framework.yaml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/api/config/services.yaml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/api/public/index.php" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/api/src/Controller/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/api/src/Entity/Tag.php" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/api/src/Entity/Task.php" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/api/src/Entity/User.php" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/api/src/EventListener/UserEntityListener.php" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/api/src/Kernel.php" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/api/src/Repository/TagRepository.php" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/api/src/Repository/TaskRepository.php" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/api/src/Repository/UserRepository.php" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/api/symfony.lock" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/docker-compose.yml" beforeDir="false" afterPath="$PROJECT_DIR$/docker-compose.yml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/docker/php/conf.d/10-opcache.ini" beforeDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -20,8 +52,14 @@
         <entry key="$PROJECT_DIR$" value="separated-dev-tools" />
       </map>
     </option>
-    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/api" />
   </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;smaloron&quot;
+  }
+}</component>
   <component name="GitToolBoxStore">
     <option name="recentBranches">
       <RecentBranches>
@@ -47,6 +85,12 @@
       </RecentBranches>
     </option>
   </component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/smaloron/docker-symfony-api-skeleton.git&quot;,
+    &quot;accountId&quot;: &quot;3e4ae8fc-950f-491d-8029-16c2a8d319aa&quot;
+  }
+}</component>
   <component name="PhpWorkspaceProjectConfiguration" interpreter_name="/usr/local/Cellar/php/8.4.3/bin/php">
     <include_path>
       <path value="$PROJECT_DIR$/api/vendor/composer" />
@@ -184,22 +228,33 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
-    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
-    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
-    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
-    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
-    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
-    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "git-widget-placeholder": "master",
+    "last_opened_file_path": "/Users/seb/Documents/formation/cda-mut/sf-api-platform/api/src/EventListener",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "vue.rearranger.settings.migration": "true"
+  },
+  "keyToStringList": {
+    "DatabaseDriversLRU": [
+      "postgresql"
+    ]
   }
-}</component>
+}]]></component>
   <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$/api/src/EventListener" />
+      <recent name="$PROJECT_DIR$/api/src/Repository" />
+      <recent name="$PROJECT_DIR$/api/src/Entity" />
+    </key>
     <key name="MoveFile.RECENT_KEYS">
       <recent name="$PROJECT_DIR$/docker/php" />
       <recent name="$PROJECT_DIR$/docker" />
@@ -224,6 +279,8 @@
       <workItem from="1768732460146" duration="6532000" />
       <workItem from="1768755171872" duration="191000" />
       <workItem from="1768755366101" duration="6210000" />
+      <workItem from="1769056665672" duration="88000" />
+      <workItem from="1769056820268" duration="6922000" />
     </task>
     <task id="LOCAL-00001" summary="Initial commit">
       <option name="closed" value="true" />

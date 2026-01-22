@@ -6,7 +6,7 @@ services:
   # =========================
   php:
     # Nom explicite du conteneur Docker
-    container_name: cda-php
+    container_name: api-php
 
     # Construction d'une image personnalisée
     build:
@@ -36,7 +36,7 @@ services:
   # =========================
   nginx:
     # Nom explicite du conteneur Nginx
-    container_name: cda-webserver
+    container_name: api-webserver
 
     # Image officielle Nginx, version légère basée sur Alpine
     image: nginx:1.27-alpine
@@ -64,7 +64,7 @@ services:
   # =========================
   db:
     # Nom explicite du conteneur PostgreSQL
-    container_name: cda-database
+    container_name: api-database
 
     # Image officielle PostgreSQL
     image: postgres:17-alpine
@@ -95,7 +95,7 @@ services:
   # =========================
   redis:
     # Nom explicite du conteneur Redis
-    container_name: cda-redis
+    container_name: api-redis
 
     # Image officielle Redis
     image: redis:7-alpine
